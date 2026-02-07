@@ -5,9 +5,10 @@
 
 body{
     background: #7d62f7;
-          background-image:linear-gradient(120deg,#6e46ff,rgb(92, 107, 235),#4c49f0);
-    color:#fff ;
+          /* background-image:linear-gradient(120deg,#6e46ff,rgb(92, 107, 235),#4c49f0); */
+    color:#000 ;
     font-family: system-ui;
+    background-color: rgba(165, 165, 150, 0.404);
    
 }
 .crud{
@@ -18,23 +19,53 @@ margin: auto;
 .head{
     text-align: center;
     margin: 10px 0px;
-    color: #fff;
+    color: #000;
     
 }
+
 .input{
-      background-image:linear-gradient(120deg,#6e46ff,rgb(92, 107, 235),#4c49f0);
     display:grid;
     border-radius: 20px;
-    border: #fff 3px solid;
-    
+    background-color:rgb(231, 226, 226);
+    box-shadow: 10px 10px 10px blue;
+    margin-bottom: 10px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.input::before{
+  content:"";
+  position:absolute;
+  width:190%;
+  height:190%;
+  background: conic-gradient(rgb(0, 255, 64),blue,rgb(200, 252, 103),red);
+  animation:spin 8s linear infinite;
+  z-index:-2;
+}
+
+.input::after{
+  content:"";
+  position:absolute;
+  inset:3px;
+  background:rgb(231, 226, 226);
+  border-radius:18px;
+  z-index:-1;
+}
+
+@keyframes spin{
+  100%{
+    transform:rotate(360deg);
+  }
 }
 .searchBlock {
-      background-image:linear-gradient(120deg,#6e46ff,rgb(92, 107, 235),#4c49f0);
-    border: #fff 3px solid;
+    background-color:rgb(231, 226, 226);
+    border: none;
     display: flex;
     border-radius: 15px;
     height: 60px;
-
+    box-shadow: 0px 10px 10px blue;
+    margin-bottom: 10px;
 
 }
 input{
@@ -42,20 +73,20 @@ input{
     height: 30px;
     outline: none;
     border: none;
-    background: #fdeded;
+    background: #ece9e9;
     margin: 10px 0px 0px 40px;
-    border: #fff 3px solid;
+    border: #090a0c 1px solid;
      
     border-radius: 10px;
     padding: 4px;
     color: #000;
 }
 input:focus{
-    background-image:linear-gradient(120deg,#4954f1,rgb(72, 89, 238),#4c49f0);    
     color: #fff;
-    border: #000 2px solid;
-    width: 41%;
-    transition: 2s;
+    background-color:rgb(203, 185, 252);
+    transition: 1s;
+        box-shadow: 0px 5px 5px blue;
+
 }
 #discound , #taxes{
     margin-left: -40px;
@@ -65,6 +96,7 @@ input:focus{
     padding: 5px 2px;
     border-radius: 4px ;
     margin-left: 40px;
+    color: white;
 }
 #total::before{
 content: 'Total : ';
@@ -114,6 +146,8 @@ table{
     width: 100%;
     text-align:center;
     margin: 10px 0;
+    box-shadow: 5px 5px 5px blue;
+
 }
 table th{
     text-transform: uppercase;
@@ -121,6 +155,8 @@ table th{
 }
 th,td{
     padding: 5px;
+        border-radius: 5px;
+
 }
 td{
     background-color:#fff;
@@ -128,6 +164,7 @@ td{
     font-size:larger ;
     
 }
+
 #update{
     background: yellow;
     padding: 3px;
@@ -143,9 +180,11 @@ td{
 }
 #deleteall{
     
-    background-image:linear-gradient(120deg,#6e46ff,rgb(92, 107, 235),#4c49f0);
-    border: #fff 3px solid;
+    background-color:rgb(231, 226, 226);
+    border: none;
     border-radius: 15px;
+    box-shadow: 0px 10px 10px blue;
+    margin-bottom: 10px;
 }
 .price input{
     margin: 5px 40px;
